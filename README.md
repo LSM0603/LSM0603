@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Weichen Lin 👋
 
-<!--
-**LSM0603/LSM0603** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Former ByteDance developer · Shanghai**
 
-Here are some ideas to get you started:
+I build small demos for learning and fun, exploring AI tools, market data, and systems programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I've been exploring
+
+**Market data and quantitative research** — local datasets, visualization, and backtesting demos.
+
+**Systems programming** — a learning-oriented Rust / RISC-V microkernel experiment.
+
+**Smart contracts** — a Solidity crowdfunding demo.
+
+## Tools I work with
+
+`Python` · `TypeScript` · `JavaScript` · `Rust` · `Solidity`
+
+---
+
+These are personal demos made for learning and fun. Some repositories are private.
