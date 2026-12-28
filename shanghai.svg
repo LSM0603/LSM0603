@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 600 166" width="1200" height="332" role="img" aria-labelledby="name desc">
+  <title id="name">Weichen Lin</title>
+  <desc id="desc">A ferry crosses the Huangpu River beneath the lights of Shanghai.</desc>
+  <style>
+    .ferry { transform: translateX(155px) }
+    @media (prefers-reduced-motion: no-preference) {
+      .ferry { animation: sail 45s linear infinite; }
+      .lights { animation: pulse 3s ease-in-out infinite alternate; }
+      .cursor { animation: pulse 1.1s steps(2) infinite alternate; }
+      .ripples { animation: drift 4s ease-in-out infinite alternate; }
+    }
+    @keyframes sail { from { transform: translateX(-60px) } to { transform: translateX(610px) } }
+    @keyframes pulse { to { opacity: .28 } }
+    @keyframes drift { to { transform: translateX(8px) } }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b1235"/>
+      <stop offset=".52" stop-color="#31316d"/>
+      <stop offset=".83" stop-color="#9b5394"/>
+      <stop offset="1" stop-color="#ff957d"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#ffb183" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ff7398" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="river" x2="0" y2="1">
+      <stop stop-color="#393873"/>
+      <stop offset="1" stop-color="#0d1232"/>
+    </linearGradient>
+    <pattern id="windows" width="6" height="8" patternUnits="userSpaceOnUse">
+      <path fill="#879af8" d="M0 0h1v2H0zm3 4h1v2H3z"/>
+      <path fill="#ffbf91" d="M3 0h1v1H3z"/>
+    </pattern>
+    <pattern id="neon" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#6cdff6" d="M0 0h4v1H0z"/>
+    </pattern>
+    <g id="block">
+      <path fill="#191b4a" d="M0 0h14v40H0z"/>
+      <path fill="url(#windows)" d="M1 2h11v36H1z"/>
+      <path fill="#ff969a" d="M0 0h14v1H0z"/>
+    </g>
+    <path id="star" fill="#fff5da" d="M0-2h1v2h2v1H1v2H0V1h-2V0h2z"/>
+    <g id="glint" fill="currentColor">
+      <path d="M0 0h14v1H0zm-4 3h13v1H-4zm12 2h10v1H8zm-6 4h9v1H2z"/>
+      <path opacity=".6" d="M-3 12h13v1H-3zm11 3h12v1H8zm-7 4h8v1H1zm4 5h8v1H5z"/>
+    </g>
+    <clipPath id="shore"><path d="M0 0h600v131H0z"/></clipPath>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h600v131H0z"/>
+  <ellipse fill="url(#haze)" cx="406" cy="100" rx="195" ry="92"/>
+  <g shape-rendering="crispEdges">
+    <path stroke="#c1d8ff" stroke-dasharray="1 43 1 29 1 58 1 17 1 79" d="M6 12h592M92 24h484M267 46h318M28 97h490M241 70h350"/>
+    <g class="lights">
+      <use xlink:href="#star" x="192" y="19"/><use xlink:href="#star" x="308" y="35"/>
+      <use xlink:href="#star" x="404" y="16"/><use xlink:href="#star" x="567" y="34"/>
+      <use xlink:href="#star" x="264" y="87"/>
+    </g>
+    <circle cx="416" cy="69" r="30" fill="#ffbc89"/>
+    <path fill="#ffdfad" d="M386 69a30 30 0 0 1 60 0z"/>
+    <path stroke="#e68994" stroke-width="2" d="M382 76h59m-45 5h58m-65 6h61m-51 6h53"/>
+    <path fill="#ffa1b0" opacity=".42" d="M279 65h23v-3h16v2h12v2h-51zm230-10h20v-3h11v-2h17v3h18v3h-66zM32 94h58v-3h32v2h20v2H32z"/>
+    <path fill="#ffacaa" opacity=".6" d="M235 103h38v-2h23v-3h21v3h12v3h-94zm126-25h12v-3h24v2h25v2h-61z"/>
+    <g clip-path="url(#shore)">
+      <!-- Far bank -->
+      <path fill="#634279" d="M0 130v-26h20v5h29v-8h18v9h25v-3h16v-5h9v10h16v-7h16v-6h9v-3h10v10h12v6h27v-5h17v-4h14v6h18v4h16v-6h8v-6h14v-8h12v-9h9v18h18V92h23v10h13V87h12v5h12v14h17V90h9v-6h7v17h15V80h11v19h40V74h13V64h14v24h17V76h14v-6h8v16h12V67h12v18h15V75h22v56z"/>
+      <path fill="#353068" d="M0 131v-18h29v-6h9v9h32v-5h14v6h16v-8h12v7h35v-12h14v7h24v6h13v-5h8v-3h9v12h32v-7h11v-5h10v7h19V95h8v1h4v17h23V99h17v22h16v-15h12V96h10v1h6v13h14V97h12v6h20V92h14v10h44V85h15v12h17V86h29v-5h15v13h15V78h31v53z"/>
+      <!-- Oriental Pearl -->
+      <path stroke="#201c50" stroke-width="3" d="M331 128l17-32 17 32m-20-3V49m6 76V49"/>
+      <path stroke="#ff9ca6" d="M329 128l17-32m-3 0V54m5 42V38"/>
+      <path stroke="#201c50" d="M348 51V18"/>
+      <circle fill="#ff9989" cx="348" cy="18" r="1.5" class="lights"/>
+      <circle fill="#301d52" cx="348" cy="39" r="3"/>
+      <circle fill="#301d52" cx="348" cy="56" r="9"/>
+      <circle fill="#301d52" cx="348" cy="96" r="13"/>
+      <path fill="#fa739f" d="M340 55a8 8 0 0 1 16 0zm-4 39a12 12 0 0 1 24 0z"/>
+      <path stroke="#ffd494" stroke-width="2" d="M338 56h20m-24 40h28m-17-57h6"/>
+      <path stroke="#ed70aa" d="M341 60h14m-17 41h20m-16 4h12"/>
+      <!-- Jin Mao, World Financial Center, Shanghai Tower -->
+      <path fill="#1d204f" d="M427 130V86h3v-9h2v-8h2v-6h2v-8h2v8h2v6h2v8h2v9h3v44z"/>
+      <path stroke="#ffb881" stroke-width="2" d="M429 86h16m-14-9h12m-10-8h8m-6-6h4m-9 28h14m-14 5h14m-14 5h14"/>
+      <path fill="#192151" fill-rule="evenodd" d="M451 130l6-90h19l3 90zm9-86 3 11h7l3-11z"/>
+      <path fill="none" stroke="#73d6ff" d="M451 130l6-90h19l-5 16h-9l-4-13m13 14-15 65"/>
+      <path fill="#242155" d="M482 130q13-54 10-103l17-9q-3 15 0 40l9 72z"/>
+      <path fill="#61539c" d="M483 130q13-54 10-102l14-7q-6 13-7 38l-6 71z"/>
+      <path fill="url(#neon)" d="M483 130q13-54 10-102l14-7q-6 13-7 38l-6 71z"/>
+      <path stroke="#91fcff" fill="none" d="M483 126q12-51 9-99l17-9q-4 20-1 38l7 67"/>
+      <path stroke="#fe9aaf" fill="none" d="M497 27l12-6m-1 3q-12 16-14 94"/>
+      <use xlink:href="#block" x="7" y="107"/><use xlink:href="#block" x="24" y="116"/>
+      <use xlink:href="#block" x="58" y="112"/><use xlink:href="#block" x="82" y="118"/>
+      <use xlink:href="#block" x="130" y="114"/><use xlink:href="#block" x="174" y="115"/>
+      <use xlink:href="#block" x="225" y="111"/><use xlink:href="#block" x="251" y="119"/>
+      <use xlink:href="#block" x="270" y="108"/><use xlink:href="#block" x="298" y="104"/>
+      <use xlink:href="#block" x="315" y="112"/><use xlink:href="#block" x="363" y="107"/>
+      <use xlink:href="#block" x="379" y="100"/><use xlink:href="#block" x="405" y="110"/>
+      <use xlink:href="#block" x="419" y="105"/><use xlink:href="#block" x="447" y="114"/>
+      <use xlink:href="#block" x="471" y="97"/><use xlink:href="#block" x="496" y="111"/>
+      <use xlink:href="#block" x="514" y="92"/><use xlink:href="#block" x="531" y="101"/>
+      <use xlink:href="#block" x="558" y="87"/><use xlink:href="#block" x="582" y="95"/>
+      <path fill="#101330" d="M0 131v-11h17v-5h9v8h15v-5h8v7h19v-4h28v-5h8v6h47v-9h18v10h23v-4h11v4h40v-3h49v-7h8v8h20v-3h9v6h20v-3h21v-4h11v4h18v-8h9v5h25v-7h11v11h15v-6h24v4h32v-9h17v7h13v-12h12v5h24v-6h19v26z"/>
+      <path stroke="#ffbc84" stroke-dasharray="3 2 1 3 7 2" d="M0 128h600"/>
+    </g>
+    <path fill="url(#river)" d="M0 131h600v35H0z"/>
+    <path stroke="#f591b9" stroke-dasharray="14 6 8 20 5 23" d="M0 132h600"/>
+    <g opacity=".74" class="ripples">
+      <use xlink:href="#glint" x="44" y="134" color="#756db9"/>
+      <use xlink:href="#glint" x="135" y="131" color="#ffa18c"/>
+      <use xlink:href="#glint" x="233" y="135" color="#9974bd"/>
+      <use xlink:href="#glint" x="298" y="131" color="#fa9186"/>
+      <use xlink:href="#glint" x="338" y="134" color="#ff69a4"/>
+      <use xlink:href="#glint" x="386" y="131" color="#ffbc84"/>
+      <use xlink:href="#glint" x="426" y="135" color="#fa9186"/>
+      <use xlink:href="#glint" x="455" y="132" color="#68bcff"/>
+      <use xlink:href="#glint" x="487" y="135" color="#63ecff"/>
+      <use xlink:href="#glint" x="548" y="131" color="#c487c2"/>
+    </g>
+    <path stroke="#7571b9" opacity=".55" stroke-dasharray="17 48 4 13 7 22" d="M-5 137h600m-554 6h557M0 152h580M11 161h585"/>
+    <g class="ferry" style="animation-delay:-15s">
+      <path stroke="#c3cafa" d="M-23 152H40m-50 2H3"/>
+      <path fill="#0a0f28" d="M0 146h47l-6 5H4zm6-6h29v6H6zm9-4h14v4H15zm4-4h1v4h-1z"/>
+      <path stroke="#ffd68f" stroke-width="2" stroke-dasharray="3 1" d="M8 143h25m-16-5h11"/>
+      <path stroke="#ff867e" d="M1 147h44"/>
+    </g>
+  </g>
+  <g font-family="monospace" font-weight="bold">
+    <text x="32" y="36" font-size="11" fill="#79ffe0">$ whoami</text>
+    <text x="30" y="73" font-size="35" letter-spacing="-1" fill="#fff7ee">Weichen Lin</text>
+    <path class="cursor" fill="#79ffe0" d="M258 70h16v4h-16z"/>
+  </g>
+</svg>
