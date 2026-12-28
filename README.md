@@ -2,7 +2,7 @@
 
 **Former ByteDance developer · Shanghai**
 
-I build small demos for learning and fun, exploring AI tools, market data, and systems programming.
+I build small projects for learning and fun, exploring AI tools, market data, and systems programming.
 
 ## What I've been exploring
 
