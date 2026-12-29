@@ -1,39 +1,42 @@
 # ![Weichen Lin — Shanghai skyline at dusk](./shanghai.svg)
 
-I'm a former ByteDance developer based in Shanghai. I build small projects
-for learning and fun, often with AI tools. Lately I've been writing a
-compiler and finding out what it takes to keep a tiny OS running.
+I'm a former ByteDance developer based in Shanghai. I learn by building
+small projects, often with AI tools. Lately I've been exploring how
+compilers and algebra systems transform expressions, one step at a time.
 
 ## What I'm building
 
 ### seed · `Rust` `LLVM`
 
-I'm learning how compilers work by building a statically typed language.
-My compiler, `seedc`, now compiles closures to native code. Next up are
-algebraic data types, exhaustive pattern matching, and generics.
+I'm building a statically typed language that compiles to native code.
+`seedc` now checks pattern matches for missing cases and compiles generic
+functions. I also wrote a tracing garbage collector. Next I'd like to
+give seed a module system and a small standard library.
 
 <details>
 <summary>What exit code does this seed program return?</summary>
 
 ```text
-def add(x: Int): Int => Int {
-    y => x + y
-}
-
 def main(): Int {
-    val plusTwo = add(2);
-    plusTwo(40)
+    val names = Array("Shanghai", "上海");
+    40 + names.get(1).length()
 }
 ```
 
 <details>
 <summary>Reveal the answer</summary>
 
-**42.** The closure keeps `x = 2` alive after `add` returns. When
-`plusTwo(40)` runs, it adds that captured value to 40.
+**42.** Index `1` selects `"上海"`. Those two characters take six bytes
+in UTF-8, but seed's `length()` counts Unicode scalar values. It returns 2.
 
 </details>
 </details>
+
+### LambdaMath · `Haskell`
+
+Given `2 * (3 + 4)`, would you add first or distribute the 2?
+My algebra prototype records which rule changed which part of the
+expression. Next I want to replay each route to `14` in the terminal.
 
 ### SparrowOS · `Rust` `RISC-V` `QEMU`
 
@@ -41,6 +44,13 @@ A microkernel that runs on one or two virtual cores. Type `fault` in its
 shell and a service tries to access memory it doesn't own. I'd like to
 turn that experiment into a hands-on lesson in how the kernel isolates
 a failing service.
+
+### MerchFlow · `Java` `RocketMQ`
+
+What if a cancellation arrives before the original product submission?
+I'm testing how a product selection service handles duplicate and
+out-of-order messages. Buyers can already select products and request
+samples. Next I'd like to add sample reviews and quality checks.
 
 ### QuantLab · `Python` `TypeScript`
 
@@ -58,4 +68,4 @@ each payment.
 
 ---
 
-I keep these four projects in private repositories.
+I keep these projects in private repositories.
